@@ -1,0 +1,124 @@
+.category-btn {
+      border: 1px solid #000;
+      border-radius: 12px;
+      padding: 10px 15px;
+      margin: 5px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background-color: white;
+    }
+    .footer {
+      background-color: #16787d;
+      color: white;
+      padding: 20px 10px;
+    }
+    .footer h6 {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .footer a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer .icon-box {
+      background-color: white;
+      color: black;
+      padding: 8px 12px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 220px;
+      
+    }
+    .footer .icon-box i {
+      font-size: 1.5rem;
+      margin-right: 10px;
+    }
+    .footer .subscribe-form input {
+      border: none;
+      padding: 6px 10px;
+      border-radius: 5px 0 0 5px;
+      width: 60%;
+      max-width: 200px;
+    }
+    .footer .subscribe-form button {
+      border: none;
+      background-color: red;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 0 5px 5px 0;
+    }
+    .footer .social-icons a {
+      color: white;
+      font-size: 1.5rem;
+      margin-right: 10px;
+    }
+    @media (max-width: 767.98px) {
+      .footer .icon-box {
+        margin-bottom: 15px;
+      }
+    }
+         body {
+      background-color: #dff3f6;
+    }
+            .dropdown-menu {
+            width: 800px;
+            /* Adjust width */
+            padding: 20px;
+        }
+ 
+        .dropdown-header {
+            font-weight: bold;
+            font-size: 18px;
+            color: #d9534f;
+        }
+        .add-btn {
+      background-color: #ff4b4b;
+      color: white;
+      font-weight: bold;
+      padding: 8px 20px;
+      border-radius: 10px;
+      border: none;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+body {
+      background-color: #d9f1f5;
+    }
+    .product-card {
+      background-color: #fff7f7;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .product-card img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+    .star {
+      color: gold;
+    }
+    .price {
+      color: red;
+      font-weight: bold;
+    }
+    .add-btn {
+      background-color: #ff4d4d;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    

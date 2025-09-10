@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pet Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="CSS/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+</head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="images/Nav Dog.gif" alt="logo" width="45" height="30">
+        <img src="images/Nav Pets.gif" alt="logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+        <form class="d-flex me-3 search-bar">
+          <input class="form-control rounded-pill me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-light" type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <div class="d-flex align-items-center">
+          <a href="#" class="icon-btn"><i class="fas fa-map-marker-alt"></i></a>
+          <a href="#" class="icon-btn"><i class="fas fa-user"></i></a>
+          <a href="#" class="icon-btn"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+<div class="collapse navbar-collapse g-3" id="navbarNavDropdown">
+    <ul class="navbar-nav ms-5 align-items-center bar-nav g-3">
+        <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+            </li>
+        <li class="nav-item dropdown">
+         <a class="nav-link dropdown-toggle" href="#" id="dogsDropdown" role="button"  data-bs-toggle="dropdown" aria-expanded="false">
+                            Dogs
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="dogsDropdown">
+                            <div class="row">
+                                <div class="col-md-3">
+                                    <h6 class="dropdown-header">Food</h6>
+                                    <a class="dropdown-item" href="#">Dry Food</a>
+                                    <a class="dropdown-item" href="#">Wet Food</a>
+                                    <a class="dropdown-item" href="#">Prescribed Food</a>
+                                </div>
+                                <div class="col-md-3">
+                                    <h6 class="dropdown-header">Treats</h6>
+                                    <a class="dropdown-item" href="#">Biscuit</a>
+                                    <a class="dropdown-item" href="#">Dental Treats</a>
+                                    <a class="dropdown-item" href="#">Calcium Chew</a>
+                                    <a class="dropdown-item" href="#">Chicken Treat</a>
+                                </div>
+                                 <div class="col-md-3">
+                                    <h6 class="dropdown-header">Clothing</h6>
+                                    <a class="dropdown-item" href="#">Coat</a>
+                                    <a class="dropdown-item" href="#">Jacket</a>
+                                    <a class="dropdown-item" href="#">T-shirt</a>
+                                    <a class="dropdown-item" href="#">Shirt</a>
+                                </div>
+                                 <div class="col-md-3">
+                                    <h6 class="dropdown-header">Groom</h6>
+                                    <a class="dropdown-item" href="#">Shampoos</a>
+                                    <a class="dropdown-item" href="#">Wipes</a>
+                                    <a class="dropdown-item" href="#">Grooming Tool</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link dropdown-toggle" href="#" id="dogsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Cats
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="dogsDropdown">
+                            <div class="row">
+                                <div class="col-md-3">
+                                    <h6 class="dropdown-header">Food</h6>
+                                    <a class="dropdown-item" href="#">Dry Food</a>
+                                    <a class="dropdown-item" href="#">Wet Food</a>
+                                    <a class="dropdown-item" href="#">Prescribed Food</a>
+                                </div>
+                                 <div class="col-md-3">
+                                    <h6 class="dropdown-header">Treats</h6>
+                                    <a class="dropdown-item" href="#">Biscuit</a>
+                                    <a class="dropdown-item" href="#">Dental Treats</a>
+                                    <a class="dropdown-item" href="#">Calcium Chew</a>
+                                    <a class="dropdown-item" href="#">Chicken Treat</a>
+                                </div>
+                                 <div class="col-md-3">
+                                    <h6 class="dropdown-header">Clothing</h6>
+                                    <a class="dropdown-item" href="#">Coat</a>
+                                    <a class="dropdown-item" href="#">Jacket</a>
+                                    <a class="dropdown-item" href="#">T-shirt</a>
+                                    <a class="dropdown-item" href="#">Shirt</a>
+                                </div>
+                                 <div class="col-md-3">
+                                    <h6 class="dropdown-header">Groom</h6>
+                                    <a class="dropdown-item" href="#">Shampoos</a>
+                                    <a class="dropdown-item" href="#">Wipes</a>
+                                    <a class="dropdown-item" href="#">Grooming Tool</a>
+                                </div>
+                            </div>
+                    </li>
+                    <li class="nav-item">
+                         <a class="nav-link dropdown-toggle" href="#" id="dogsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Small Pets
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="dogsDropdown">
+                            <div class="row">
+                            <div class="col-md-3">
+                            <h6 class="dropdown-header">Food</h6>
+                            <a class="dropdown-item" href="#">Pellets And Hay</a>
+    </div>
+                                 <div class="col-md-3">
+                                    <h6 class="dropdown-header">Small Pet Health</h6>
+                                    <a class="dropdown-item" href="#">Supplements</a>
+    </div></li>
+
+                    <li class="nav-item">
+                        <a class="nav-link dropdown-toggle" href="#" id="dogsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Birds
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="dogsDropdown">
+                            <div class="row">
+                            <div class="col-md-3">
+                            <h6 class="dropdown-header">Food</h6>
+                            <a class="dropdown-item" href="#">seed Mix</a>
+    </div>
+                                 <div class="col-md-3">
+                                    <h6 class="dropdown-header">Bird Health</h6>
+                                    <a class="dropdown-item" href="#">Supplements</a>
+    </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link dropdown-toggle" href="#" id="dogsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Grooming
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="dogsDropdown">
+                            <div class="row">
+                            <div class="col-md-3">
+                            <h6 class="dropdown-header">Grooming</h6>
+                            <a class="dropdown-item" href="#">Shampoo And Conditioner</a>
+                            <a class="dropdown-item" href="#">Skin And Coat Care</a>
+                            <a class="dropdown-item" href="#">Wipes</a>
+                            <a class="dropdown-item" href="#">Grooming Tools</a>
+                            <a class="dropdown-item" href="#">Perfume</a>
+    </div>
+                                 
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link dropdown-toggle" href="#" id="dogsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Vets
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="dogsDropdown">
+                            <div class="row">
+                            <div class="col-md-3">
+                            <h6 class="dropdown-header">Vet Consultant</h6>
+                            <h6 class="dropdown-header">Vet Service</h6>
+                            <h6 class="dropdown-header">E-pharmacy</h6>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+ 
+                </ul>
+            </div>
+        </div></nav>
+<div class="container-fluid" >
+    <img src="images/Mixed.png" class="me-5 ms-5" alt="mixed" width="1200">
+</div>
+<div class="container py-4">
+    <div class="row justify-content-center text-center me-2">
+      <div class="col-6 col-sm-4 col-md-2 category-item">
+<a href="Dog.html"><img  src="images/Dog/Circle1.jpg"  alt="Dog" class="category-img" width="400" height="300"></a>
+        <div class="category-label">Dog</div>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 category-item">
+<a href="cat.html">      <img src="images/Cat/Circle2.jpg" alt="Cat" class="category-img"></a>  
+        <div class="category-label">Cat</div>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 category-item">
+<a href="Bird.html">       <img src="images/Birds/Circle3.jpg" alt="Bird" class="category-img"></a> 
+        <div class="category-label">Bird</div>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 category-item">
+        <img src="images/Small/Circle4.jpg" alt="Rabbit" class="category-img">
+        <div class="category-label">Rabbit</div>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 category-item">
+        <img src="images/Vet/Circle5.jpg" alt="Vets" class="category-img">
+        <div class="category-label">Vets</div>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 category-item">
+        <img src="images/Groom/Circle6.jpg" alt="Groom" class="category-img">
+        <div class="category-label">Groom</div>
+      </div>
+    </div>
+  </div>
+  <div class="container ">
+    <h3 class=" text-center heading">Complete Care for Your Dog</h3>
+    <div class="row g-4 justify-content-center py-4">
+      <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+        <div class="product-card">
+          <div class="discount-badge">20 % OFF</div>
+          <img src="images/Dog/Comple1.jpg" alt="Dog Food" class="product-image">
+          <div class="product-label">Dog Food</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+        <div class="product-card">
+          <div class="discount-badge">40 % OFF</div>
+          <img src="images/Dog/Comple11.jpg" alt="Dog Treat" class="product-image">
+          <div class="product-label">Dog Treat</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+        <div class="product-card">
+          <div class="discount-badge">30 % OFF</div>
+          <img src="images/Cat/Comple12.jpg" alt="Dog Toy" class="product-image">
+          <div class="product-label">Dog Toy</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+        <div class="product-card">
+          <div class="discount-badge">10 % OFF</div>
+          <img src="images/Vet/Comple13.jpg" alt="Shampoo" class="product-image">
+          <div class="product-label">Shampoo</div>
+        </div>
+      </div>
+    </div><br>
+    <h3 class="text-center">Toys, Treats, Feline Favorites</h3><br>
+    <div class="row g-4 justify-content-center">
+      <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+        <div class="product-card">
+          <div class="discount-badge">20 % OFF</div>
+          <img src="images/Cat/Comple14.jpg" alt="Cat Food" class="product-image">
+          <div class="product-label">Cat Food</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+        <div class="product-card">
+          <div class="discount-badge">20 % OFF</div>
+          <img src="images/Cat/Comple15.jpg" alt="Cat Treat" class="product-image">
+          <div class="product-label">Cat Treat</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+        <div class="product-card">
+          <div class="discount-badge">20 % OFF</div>
+          <img src="images/Cat/Comple16.jpg" alt="Cat Toy" class="product-image">
+          <div class="product-label">Cat Toy</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+        <div class="product-card">
+          <div class="discount-badge">20 % OFF</div>
+          <img src="images/Cat/Comple17.jpg" alt="Shampoo" class="product-image">
+          <div class="product-label">Shampoo</div>
+        </div>
+      </div>
+    </div>
+</div>
+<div class="container py-5">
+  <h2 class="text-center mb-4">Shop Our Top-Selling Favorites</h2>
+  <div class="row g-4">
+    <div class="col-sm-6 col-md-4">
+      <div class="card text-center p-3">
+        <img src="images/Cat/Pet1.jpg" class="card-img-top mx-auto" style="width: 200px; height:150px" alt="Pet Toy">
+        <div class="card-body">
+          <div class="rating mb-1">★ 4.5</div>
+          <div class="product-title">Pet Toy</div>
+          <div class="price mb-2">Rs. 850</div>
+          <button class="btn btn-cart">Add To Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-md-4">
+      <div class="card text-center p-3">
+        <img src="images/Dog/Pet2.jpg" class="card-img-top mx-auto" style="width: 200px; height:150px" alt="Dog Hoodie">
+        <div class="card-body">
+          <div class="rating mb-1">★ 4.0</div>
+          <div class="product-title">Dog Hoodie</div>
+          <div class="price mb-2">Rs. 1000</div>
+          <button class="btn btn-cart">Add To Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-md-4">
+      <div class="card text-center p-3">
+        <img src="images/Dog/Pet3.jpg" class="card-img-top mx-auto" style="width: 200px; height:150px" alt="Pet Sofa">
+        <div class="card-body">
+          <div class="rating mb-1">★ 4.5</div>
+          <div class="product-title">Pet Sofa</div>
+          <div class="price mb-2">Rs. 900</div>
+          <button class="btn btn-cart">Add To Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-md-4">
+      <div class="card text-center p-3">
+        <img src="images/Small/Pet4.jpg" class="card-img-top mx-auto" style="width: 200px; height:150px" alt="Sherwood">
+        <div class="card-body">
+          <div class="rating mb-1">★ 4.5</div>
+          <div class="product-title">Sherwood</div>
+          <div class="price mb-2">Rs. 750</div>
+          <button class="btn btn-cart">Add To Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-md-4">
+      <div class="card text-center p-3">
+        <img src="images/Groom/Pet5.jpg" class="card-img-top mx-auto" style="width: 200px; height:150px" alt="Grooming Pack">
+        <div class="card-body">
+          <div class="rating mb-1">★ 4.0</div>
+          <div class="product-title">Grooming Pack</div>
+          <div class="price mb-2">Rs. 950</div>
+          <button class="btn btn-cart">Add To Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-md-4">
+      <div class="card text-center p-3">
+        <img src="images/Dog/Pet6.jpg" class="card-img-top mx-auto" style="width: 200px; height:150px" alt="Dog Leash">
+        <div class="card-body">
+          <div class="rating mb-1">★ 4.5</div>
+          <div class="product-title">Dog Leash</div>
+          <div class="price mb-2">Rs. 400</div>
+          <button class="btn btn-cart">Add To Cart</button>
+        </div>
+      </div>
+    </div>
+</div>
+</div><br>
+<div class="container-fluid banner d-flex align-items-center justify-content-center">
+  <img src="images/Vacci1.gif" alt="Dog Left" class="me-3 d-none d-sm-block">
+  <div class="banner-text">
+    Free Vaccination For New Born Pets
+  </div>
+  <img src="images/Vacci1.gif" alt="Dog Right" class="ms-3 d-none d-sm-block">
+</div>
+<div class="container-fluid banner-family ">
+  <div class="banner-family-text">
+    Want To add New Member To your Family?
+  </div>
+</div>
+<div class="container text-center bg-primary">
+    <div class="section-title">Dog</div>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card">
+          <img src="images/Dog/Pic1.jpg" class="card-img-top" alt="Labrador Puppy">
+          <div class="card-body">
+            <h6 class="card-title">1 Month Labrador Dog</h6>
+            <p class="price">Rs. 16,000</p>
+            <button class="adopt-btn">Adopt Me</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="images/Dog/Pet2.jpg" class="card-img-top mt-3" alt="Labrador Brown & White">
+          <div class="card-body">
+            <h6 class="card-title">1 Month Labrador Brown And White Dog</h6>
+            <p class="price">Rs. 19,000</p>
+            <button class="adopt-btn">Adopt Me</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="images/Dog/Circle1.jpg" class="card-img-top" alt="Pug">
+          <div class="card-body">
+            <h6 class="card-title">3 Month Pug Dog</h6>
+            <p class="price">Rs. 18,000</p>
+            <button class="adopt-btn">Adopt Me</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="images/Dog/Pic2.jpg" class="card-img-top" alt="Pomeranian White">
+          <div class="card-body">
+            <h6 class="card-title">Pomeranian Girl Full White Dog 2 Years</h6>
+            <p class="price">Rs. 22,000</p>
+            <button class="adopt-btn">Adopt Me</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="images/Dog/Pic3.jpg" class="card-img-top" alt="Zidzoo">
+          <div class="card-body">
+            <h6 class="card-title">Brown Zidzoo 3 Month</h6>
+            <p class="price">Rs. 20,000</p>
+            <button class="adopt-btn">Adopt Me</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="images/Dog/Pic6.jpg" class="card-img-top" alt="Pomeranian Black & White">
+          <div class="card-body">
+            <h6 class="card-title">Pomeranian Boy Full Black & White Dog</h6>
+            <p class="price">Rs. 21,000</p>
+            <button class="adopt-btn">Adopt Me</button>
+          </div>
+        </div>
+      </div>
+</div>
+  </div>
+<div class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <div class="google-heading">
+        <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span> Reviews
+      </div>
+      <button class="review-btn">Review Us On Google</button>
+    </div>
+    <div class="d-flex align-items-center mb-4">
+      <span class="me-2 fs-5">4.8</span>
+      <span class="review-stars">★★★★★</span>
+    </div>
+    <div class="row row-cols-1 row-cols-md-4 g-3 mb-4">
+      <div class="col">
+        <div class="testimonial-card">
+          <div class="review-stars mb-2">★★★★★</div>
+          <p>Its Very Good</p>
+          <img src="images/Client3.webp" alt="Salima" />
+          <h6>Salima</h6>
+          <small>1 Day Ago</small>
+        </div>
+      </div>
+      <div class="col">
+        <div class="testimonial-card">
+          <div class="review-stars mb-2">★★★★★</div>
+          <p>The Range Of Pet Product Are Incredible</p>
+          <img src="images/Client1.webp" alt="John" />
+          <h6>John</h6>
+          <small>4 Day Ago</small>
+        </div>
+      </div>
+      <div class="col">
+        <div class="testimonial-card">
+          <div class="review-stars mb-2">★★★★★</div>
+          <p>I Had Amazing Experience with Buffy Pets</p>
+          <img src="images/Client2.jpg" alt="John" />
+          <h6>John</h6>
+          <small>4 Day Ago</small>
+        </div>
+      </div>
+      <div class="col">
+        <div class="testimonial-card">
+          <div class="review-stars mb-2">★★★★★</div>
+          <p>Reasonable Price And Good Products</p>
+          <img src="images/Client4.jpg" alt="John" />
+          <h6>John</h6>
+          <small>4 Day Ago</small>
+        </div>
+      </div>
+    </div>
+    <div class="tips-section text-center">
+      <h4>Health Tips by Experts</h4>
+      <div class="row row-cols-1 row-cols-md-2 g-4 justify-content-center">
+        <div class="col">
+          <div class="tips-card">
+            <div class="overlay-text">Understanding<br>Castration<br>In Pets</div>
+            <img class="ms-3" src="images/Dog/Pic1.jpg" alt="Understanding Castration" />
+          </div>
+          <div class="tips-title me-5">Understanding Castration In Pets</div>
+        </div>
+        <div class="col">
+          <div class="tips-card">
+            <div class="overlay-text">Multivitamins<br>For<br>Pets</div>
+            <img src="images/Dog/Pic3.jpg" alt="Multivitamins For Pets" />
+          </div>
+          <div class="tips-title me-5 mt-3 margin">Multivitamins For Pets</div>
+        </div>
+      </div>
+     <div class="mt-4">
+        <button class="view-more-btn">View More</button>
+      </div>
+    </div>
+  </div>
+<div class="container py-5">
+    <h3 class="text-center fw-bold mb-4">Explore Our Communities</h3>
+    <div class="row row-cols-1 row-cols-md-2 g-4 mb-4">
+      <div class="col">
+        <div class="community-card">
+          <img src="images/text.gif" alt="Buffy Pets" />
+          <div>
+            <p class="mb-2">Building Information & Communication Of Pet Parents & animal Lovers Passionate …</p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="community-card">
+          <img src="images/Dog/View.jpg" alt="Families Beagle" />
+          <div>
+            <p class="mb-2">Family Beagan is your safe haven for all pet information, discussion and content …</p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="faq-section">
+      <h5>FAQs</h5>
+      <p><strong>1. Can I find all the pet supplies I need at Buffy Pet Shop near me?</strong>
+      Yes, just search with a pet shop near me to locate Buffy and look for your preferred pet products.</p>
+
+      <p><strong>2. What services are available at the Buffy pet store near me?</strong>
+      Buffy pet stores provide expert vet consultations, professional pet grooming, access to our pet pharmacy, and personalized advice on pet care, pet products, and nutrition for your furry friends.</p>
+
+      <p><strong>3. How can I ensure I’m buying the best pet food online at Buffy Pets?</strong>
+      Buffy’s online pet store features top brands like Pedigree, Royal Canin, Whiskas, and Sheba, helping you choose high-quality, nutritious pet food online based on your pet’s needs.</p>
+
+      <p><strong>4. Are there any benefits to visiting a Buffy pet shop in person?</strong>
+      Yes, visiting our pet store lets you explore products firsthand, attend in-store events, get expert advice, and access services like vet consultations and pet spa treatments.</p>
+
+      <p><strong>5. How do I find the nearest Buffy pet store to me?</strong>
+      You can locate the nearest Buffy pet store easily by using our store locator on the Buffy website or contacting our customer support.</p>
+    </div>
+  </div>
+  <footer class="footer" style="max-height:420px">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h6>Quick Links</h6>
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Track Your Order</a>
+      </div>
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h6>Service</h6>
+        <a href="#">Pet Grooming</a>
+        <a href="#">Vet Consultation</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div class="col-md-2 col-sm-6 mb-4">
+        <h6>Explore</h6>
+        <a href="#">About Us</a>
+        <a href="#">Happy Pets</a>
+      </div>
+      <div class="col-md-4 col-sm-6 mb-4">
+        <h6>Get in Touch for Offers</h6>
+        <form class="subscribe-form d-flex mb-3">
+          <input type="email" placeholder="Enter your mail id" required>
+          <button type="submit">Submit</button>
+        </form>
+        <div class="mb-2">
+          <strong>Reach us:</strong> <span>support@buffy.com</span>
+        </div>
+        <p style="font-size: 0.9rem;">
+          Join our Zigly community and be the first to know about exciting updates, services, and expert advice on caring for your furry friends.
+        </p>
+        <div class="social-icons mt-2">
+          <a href="#"><i class="fab fa-facebook p-2"></i><i class="fab fa-youtube p-2"></i><i class="fab fa-instagram p-2"></i></a>
+          </div>
+      </div>
+
+    </div>
+    <div class="d-flex flex-wrap justify-content-start">
+      <div class="icon-box me-3">
+        <i class="fas fa-truck"></i>
+        <div>
+          <strong>Free Shipping</strong><br>
+          <small>on order all above 700</small>
+        </div>
+      </div>
+      <div class="icon-box">
+        <i class="fas fa-undo-alt"></i>
+        <div>
+          <strong>Easy Return</strong><br>
+          <small>Policy</small>
+        </div>
+      </div>
+    </div>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
